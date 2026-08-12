@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle">
+    <channel>
+        <title>IRIS</title>
+        <link>https://raw.githubusercontent.com/karpovantonme/iris/main/appcast.xml</link>
+        <description>Обновления IRIS</description>
+        <language>ru</language>
+    </channel>
+</rss>
